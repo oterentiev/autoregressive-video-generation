@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software in academic research, please cite this software record."
+title: "Autoregressive Video Generation with Error Propagation"
+type: software
+authors:
+  - family-names: "Lytvynenko"
+    given-names: "Volodymyr"
+    email: "immun56@gmail.com"
+    affiliation: "Department of Artificial Intelligence, National Technical University of Ukraine \"Igor Sikorsky Kyiv Polytechnic Institute\", Kyiv, Ukraine"
+version: "1.0.0"
+date-released: "2026-08-17"
+license: "MIT"
+abstract: "Experimental implementation for conditional autoregressive video prediction and explicit analysis of prediction-error propagation. The software compares ConvGRU, ConvLSTM, and a compact PredRNN-style architecture using synthetic moving-square video sequences, autoregressive evaluation, ablation experiments, and paired statistical tests."
+keywords:
+  - autoregressive video prediction
+  - error propagation
+  - ConvGRU
+  - ConvLSTM
+  - PredRNN
+  - video prediction
+  - recurrent neural networks
+  - uncertainty
+  - machine learning
+  - deep learning
