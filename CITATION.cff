@@ -8,6 +8,7 @@ authors:
     email: "immun56@gmail.com"
     affiliation: "Department of Artificial Intelligence, National Technical University of Ukraine \"Igor Sikorsky Kyiv Polytechnic Institute\", Kyiv, Ukraine"
 version: "1.0.0"
+repository-code: "https://github.com/oterentiev/autoregressive-video-generation"
 date-released: "2026-08-17"
 license: "MIT"
 abstract: "Experimental implementation for conditional autoregressive video prediction and explicit analysis of prediction-error propagation. The software compares ConvGRU, ConvLSTM, and a compact PredRNN-style architecture using synthetic moving-square video sequences, autoregressive evaluation, ablation experiments, and paired statistical tests."
