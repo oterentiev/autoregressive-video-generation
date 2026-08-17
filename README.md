@@ -92,7 +92,7 @@ The complete experimental pipeline can be started with:
 python run_experiments.py
 ```
 
-By default, generated result files are written to `../results` relative to the script location. A different output directory can be specified with `--out`:
+By default, generated result files are written to the `results` directory in the current working directory. A different output directory can be specified with `--out`:
 
 ```bash
 python run_experiments.py --out results
@@ -207,6 +207,8 @@ If you use this software in academic research, please cite the associated softwa
 **DOI:** To be added after the first Zenodo release.
 
 A machine-readable citation is provided in [`CITATION.cff`](CITATION.cff).
+
+**Repository:** https://github.com/oterentiev/autoregressive-video-generation
 
 ## Author
 
